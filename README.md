@@ -1,8 +1,12 @@
 # NCEI Go
 
-**NCEI Go** 是一个基于 Web 的纯前端可视化气象数据获取工具。它采用独特的 **Dual-Core（双核）架构**，在地图上交互式展示全球气象站点，并生成直达 NOAA NCEI 官方服务器的 CSV 数据下载链接。
+**在地图上找气象站，按时间范围下载 NOAA NCEI 数据。** 选择逐时、逐日、逐月或逐年数据，再选站点和日期。网页会生成指向 NOAA 官方服务器的 CSV 下载链接。
 
-> **核心特性**：纯前端无后端 · 双核索引引擎 · 批量多选 · 官方全尺度支持
+**Find weather stations and download NOAA climate data.** Choose a time scale, select stations on the map and set the date range. CSV files come directly from NOAA NCEI. The browser handles station selection and link generation.
+
+[打开地图 / Open the station map](https://Rimagination.github.io/ncei-go/)
+
+第一次使用时，可以先选一个站点和一个月的逐日数据，核对站号、日期和缺测情况，再批量选择其他站点。
 
 ## 🌟 主要功能
 
