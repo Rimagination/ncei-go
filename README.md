@@ -38,3 +38,22 @@
 数据来自 [NOAA NCEI](https://www.ncei.noaa.gov/)，本工具不代存或加工观测数据。研究中请引用对应数据集。GHCN-Daily 参见 Menne 等（2012），GHCN-Hourly 参见 Menne 等（2023）。可在工具的 Citation 侧栏查看引文。
 
 本项目仅供学术研究与教育使用。开发者不对数据准确性或 NOAA 服务可用性作保证。
+
+## 作者名片
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/Rimagination/easygee/main/assets/readme/author-card.webp"><img src="https://raw.githubusercontent.com/Rimagination/easygee/main/assets/readme/author-card.webp" width="800" alt="川柏同学的名片，含 GitHub 账号 Rimagination 和微信二维码。点击查看原图。"></a>
+</p>
+
+## Star History
+
+<p align="center">
+  <a href="https://www.star-history.com/?repos=Rimagination%2Fncei-go&amp;type=date&amp;legend=top-left">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Rimagination%2Fncei-go&amp;type=date&amp;legend=top-left&amp;theme=dark">
+      <img src="https://api.star-history.com/svg?repos=Rimagination%2Fncei-go&amp;type=date&amp;legend=top-left&amp;theme=light" width="720" alt="GitHub Star 变化曲线 · Rimagination/ncei-go">
+    </picture>
+  </a>
+</p>
+
+[查看交互版 Star History](https://www.star-history.com/?repos=Rimagination%2Fncei-go&type=date&legend=top-left)
