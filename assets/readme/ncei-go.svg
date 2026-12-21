@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192" role="img" aria-labelledby="title desc">
+  <title id="title">NCEI Go</title>
+  <desc id="desc">A weather station marker with a sun and cloud on a folded map.</desc>
+  <defs>
+    <linearGradient id="field" x1="0" y1="0" x2=".7" y2="1">
+      <stop stop-color="#3788D7"/>
+      <stop offset="1" stop-color="#163766"/>
+    </linearGradient>
+    <clipPath id="tile"><rect x="4" y="4" width="184" height="184" rx="44"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="url(#field)" d="M0 0H192V192H0z"/>
+    <g opacity=".27" fill="none" stroke="#CBE9FF" stroke-width="2.5">
+      <path d="M-8 45Q87 93 200 45M-8 83Q87 117 200 83M36 0Q6 79 41 152M156 0Q186 79 151 152"/>
+    </g>
+    <g stroke="#D6F9EA" stroke-width="4">
+      <path fill="#8FE2CB" d="m27 146 12-45 39-11 38 12 37-12 12 48-44 17-44-13-50 15z"/>
+      <path fill="#48BCA4" d="m78 90-1 52 44 13-5-53z"/>
+    </g>
+    <path d="m31 139 31-10 25 5m42 1 30-10" stroke="#F0FFEB" stroke-width="5" fill="none"/>
+    <ellipse cx="96" cy="130" rx="17" ry="5" fill="#1A5F74" opacity=".5"/>
+    <path fill="#F8FFFF" d="M96 129C88 120 53 89 53 67a43 43 0 0 1 86 0c0 22-35 53-43 62Z"/>
+    <circle fill="#2666B0" cx="96" cy="67" r="33"/>
+    <circle cx="105" cy="57" r="14" fill="#FFCF56"/>
+    <path fill="#FFF" d="M80 83a10 10 0 1 1 1-20 14 14 0 0 1 27 3 9 9 0 1 1 3 17Z"/>
+  </g>
+</svg>

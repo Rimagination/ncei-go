@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/readme/ncei-go.svg" alt="NCEI Go" width="116">
+</p>
+
 # NCEI Go
 
 [简体中文](./README.md) · **English**
