@@ -2,11 +2,15 @@
   <img src="assets/readme/ncei-go.svg" alt="NCEI Go" width="116">
 </p>
 
+<div align="center">
+
 # NCEI Go
 
 **简体中文** · [English](./README.en.md)
 
 **[打开气象站地图](https://Rimagination.github.io/ncei-go/)**，按站点和日期下载 NOAA NCEI 逐时、逐日、逐月或逐年气象数据。浏览器生成查询链接，CSV 由 NOAA 直接提供。
+
+</div>
 
 ## 快速开始
 
